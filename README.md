@@ -1,4 +1,4 @@
-# Claude Mascotte
+# Klaud Mascotte
 
 Une petite mascotte en pixel art qui vit sur ton fond d'écran Windows : elle se promène, construit un jardin, réagit à la météo, lit tes notifications à voix haute et peut réfléchir avec une IA (OpenAI, Claude, Gemini, par clé API ou par CLI).
 
@@ -6,9 +6,9 @@ Une petite mascotte en pixel art qui vit sur ton fond d'écran Windows : elle se
 
 ## Installer
 
-1. Télécharge **`Installer Claude Mascotte.exe`** (ou le ZIP) dans la [dernière version](../../releases/latest).
+1. Télécharge **`Installer Klaud Mascotte.exe`** (ou le ZIP) dans la [dernière version](../../releases/latest).
 2. Lance-le. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires** puis **Exécuter quand même** (l'application n'est pas signée).
-3. Claude arrive sur ton bureau et se présente.
+3. Klaud arrive sur ton bureau et se présente.
 
 Il faut Windows 10 ou 11 et Microsoft Edge (déjà présent sur Windows). Pas besoin de droits administrateur.
 
